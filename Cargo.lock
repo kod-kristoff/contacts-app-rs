@@ -126,12 +126,12 @@ dependencies = [
 
 [[package]]
 name = "axum-template"
-version = "3.0.0"
+version = "4.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3df50f7d669bfc3a8c348f08f536fe37e7acfbeded3cfdffd2ad3d76725fc40c"
+checksum = "5958dc280f5a0861720a48d6d621f9fe2a99b44690d2409767d7d9d0b35a8577"
 dependencies = [
  "axum",
- "minijinja",
+ "minijinja 3.1.0",
  "serde",
  "thiserror",
 ]
@@ -170,7 +170,7 @@ dependencies = [
  "axum-messages",
  "axum-template",
  "fs-err",
- "minijinja",
+ "minijinja 2.17.0",
  "serde",
  "serde_json",
  "tokio",
@@ -475,6 +475,15 @@ checksum = "65ab6f50e4e8fb40bd21f527066bd019f5b029035b4e5ac9b9f9ba526c6bd87b"
 dependencies = [
  "memo-map",
  "self_cell",
+ "serde",
+]
+
+[[package]]
+name = "minijinja"
+version = "3.1.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "509eeb2603a84eccabb4d75f6ec8ba23b46bbf441aaeb863d6b83a5887fd51e4"
+dependencies = [
  "serde",
 ]
 
